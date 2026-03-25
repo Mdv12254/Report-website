@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fire Risk </title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="md.css">
+<style>
+    .nav-index:hover {background-color: darkolivegreen !important;}
+    .nav-Meeting_the_Brief:hover {background-color: darkolivegreen !important;}
+    .nav-Investigation:hover {background-color: darkolivegreen !important;}
+    .nav-PlanDesign:hover {background-color: darkolivegreen !important;}
+    .nav-Create:hover {background-color: darkolivegreen !important;}
+    .nav-Evaluation:hover {background-color: darkolivegreen !important;}
+    .nav-References:hover {background-color: darkolivegreen !important;}
+    .nav-Word_count:hover {background-color: darkolivegreen !important;}
+
+</style>
+</head>
+<body>
+
+<!-- Links-->
+<div class="md-top">
+  <div class="md-row md-padding md-black">
+    <div class="md-col s1">
+      <a href="index.html" class="md-button md-block nav-index">index</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Meeting_the_Brief.html" class="md-button md-block nav-Meeting_the_Brief">Meeting the Brief</a>
+    </div>
+    <div class="md-col s1">
+      <a href="Investigation.html" class="md-button md-block nav-Investigation">Investigation</a>
+    </div>
+    <div class="md-col s2">
+      <a href="PlanDesign.html" class="md-button md-block nav-PlanDesign">Plan & Design</a>
+    </div>
+    <div class="md-col s1">
+      <a href="Create.html" class="md-button md-block nav-Create">Create</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Evaluation.html" class="md-button md-block nav-Evaluation">Evaluation</a>
+    </div>
+    <div class="md-col s1">
+      <a href="References.html" class="md-button md-block nav-References">References</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Word_count.html" class="md-button md-block nav-Word_count">Word count</a>
+    </div>
+  </div>
+</div>
+
+<!--Main content-->
+<div class="md-container" style="margin-top: 60px; max-width: 1400px; padding: 60px 20vw;">
+  <h1>Plan and Design</h1>
+  <div class="info">
+    <p>The project will be a fire risk monitoring system,
+      my main aims are to develop a program using an embedded system (Micro: bit)
+      which will use sensors to collect environmental data and use this data and produce
+      a fire risk indicator e.g. a buzzer or a led display indicating danger. 
+      This system will start manually but once started will be able to run by itself, 
+      also adapting to changing conditions.
+   </p>
+   <p>
+    Options I'm considering:
+   </p>
+   <p>
+    Smoke detector: 
+    One of the options I'm considering is making a smoke detector system which will take in real time data such as smoke levels,
+    and light levels. The system will detect the high level of smoke, take in the light reading and trigger an alert.
+    While this is effective method for detection, it will only detect the fire after it had already started. 
+    This approach will not be suitable to detect fire risk as such, also collecting data will be dangerous as some sort of smoke or fire will have to be used. 
+   </p>
+   <p>
+    Data collector: Another option is to create a system which will use data from soil moisture and temperature sensors.
+    Once the data is collected, I will be able to calculate the risk using a risk model.
+    This is a better option as it is more similar to real life fire detecting systems and allows me to meet the requirements better.
+   </p>
+   <p>
+    The way I plan to bring this project to life is by effective planning practice to avoid any future confusion.
+    I will use Makecode, Micro: bit, Thonny and Vscode to create the project report website.
+    (BR1) I will build a functional embedded system that will be started manually but will operate automatically once started. 
+    I will use a digital input such as a push button, an analogue input such as soil moisture, the primary output will be the led display and the alert.
+    the system will generate environmental data that will be sent over and stored in a csv file using python in Thonny (BR2).
+    To simulate a real-world process and collect environmental data I will use temperature and soil moisture sensors in an external environment for higher accuracy (BR3).
+    I will use Python in Thonny to develop a computer model of a wildfire risk which will use the data collected using the Micro: bit (AR1).
+    I will explore how the forest disaster risk model behaves under different conditions using “what-if” scenario simulations.
+    I will change variables and see how the output of my risk model will alter in different conditions (AR2).
+    My system will also have a feedback mechanism, e.g. a buzzer when the risk is high, I will integrate this using makecode(AR3).
+   </p>
+   <p>
+    The users or stakeholders which will benefit from this are: 
+   </p>
+   <p>
+    Environmentalists: These are people concerned with protecting the natural world,
+    they try to minimise the human effect on ecosystems, and combat climate change.
+    I think this would be useful to them as it's a way of conserving the natural world by monitoring fire risk and taking measures accordingly. 
+   </p>
+   <p>
+    Animals and wildlife: Forests are a index for animals; it's their natural habitat.
+    Destroying it may cause death of some animals, injuries, or suffocation from smoke.
+    This system will aim to act as an indicator before anything happens,
+    people in charge will take prevention measures and this will prevent habitat destruction and loss of species. 
+   </p>
+   <p>
+    Local communities: People can use these predictions to leave high risk areas,
+    it's quite common to see wildfires breaking out when people go camping or hiking,
+    carelessness with campfires can cause a wildfire to break out.
+    The fire risk monitoring system will give off a warning, and serious outcomes will be avoided. 
+   </p>
+   <hr style="border:0; height: 1px; background-color: darkgray;">
+   <img src="SystemArch.jpg" alt="System Architecture" style="width:1000px;height:550px;">
+  </div>
+  <hr style="border:0; height: 1px; background-color: darkgray;">
+</div>
+
+<!-- Footer -->
+<footer class="md-center md-light-grey md-padding-48 md-large" style="background-color: darkolivegreen; color: darkslategray;">
+</footer>
+</body>
+</html>

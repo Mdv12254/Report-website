@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fire Risk</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="md.css">
+<style>
+    .nav-home:hover {background-color: darkolivegreen !important;}
+    .nav-Meeting_the_Brief:hover {background-color: darkolivegreen !important;}
+    .nav-Investigation:hover {background-color: darkolivegreen !important;}
+    .nav-PlanDesign:hover {background-color: darkolivegreen !important;}
+    .nav-Create:hover {background-color: darkolivegreen !important;}
+    .nav-Evaluation:hover {background-color: darkolivegreen !important;}
+    .nav-References:hover {background-color: darkolivegreen !important;}
+    .nav-Word_count:hover {background-color: darkolivegreen !important;}
+
+</style>
+</head>
+<body>
+
+<!-- Links-->
+<div class="md-top">
+  <div class="md-row md-padding md-black">
+    <div class="md-col s1">
+      <a href="home.html" class="md-button md-block nav-home">Home</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Meeting_the_Brief.html" class="md-button md-block nav-Meeting_the_Brief">Meeting the Brief</a>
+    </div>
+    <div class="md-col s1">
+      <a href="Investigation.html" class="md-button md-block nav-Investigation">Investigation</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Plan&Design.html" class="md-button md-block nav-PlanDesign">Plan & Design</a>
+    </div>
+    <div class="md-col s1">
+      <a href="Create.html" class="md-button md-block nav-Create">Create</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Evaluation.html" class="md-button md-block nav-Evaluation">Evaluation</a>
+    </div>
+    <div class="md-col s1">
+      <a href="References.html" class="md-button md-block nav-References">References</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Word_count.html" class="md-button md-block nav-Word_count">Word count</a>
+    </div>
+  </div>
+</div>
+
+<!--Main content-->
+<div class="md-container" style="margin-top: 60px; max-width: 1400px; padding: 60px 20vw;">
+  <h1>Evaluation</h1>
+  <div class="info">
+    <p>To conclude, the artefact meets all the requirements of the brief. The main aim was to develop a program using an embedded system, which with the use of sensors would collect real time data and use this data to produce a fire risk indicator. All of the features I planned for, have been executed in my Artefact. My sensor readings were consistent and accurate, I was able to store them using csv files and then use them for my model. My python model produced realistic risk values, which increased and decreased according to changing temperature and soil moisture values. The what-if scenarios also contributed to demonstrating how changing environmental conditions affect the wildfire probability.  
+    I was able to extend my system to include a feedback mechanism, that adapted accordingly to changing conditions, i.e. when the fire risk was high it produced a noise alert. 
+    One of the limitations I encountered is the accuracy of the Micro: bit temperature sensor. Since the sensor is located inside of the processor, it reports temperatures slightly higher than the actual temperature.
+   </p>
+   <h5>Improvements:</h5>
+  <p>Sensors: If I was to further improve this project, I would implement additional sensors, such as light level, smoke detection, infrared and thermal sensors. More sensors would ensure accuracy and would be in line with already existing solutions. I would also work on increasing the amount and spread of sensors, along with ensuring wireless connectivity between them. 
+  <br>
+  Model: I would develop a more advanced risk model trained on real wildfire datasets, this would increase the accuracy and reliability of the predictions the model makes in real life scenarios. </p>
+  </div>
+  <hr style="border:0; height: 1px; background-color: darkgray;">
+  <img src="Sensors.png" alt="System Architecture" style="width:100%; max-width:1000px;height: auto;">
+  <hr style="border:0; height: 1px; background-color: darkgray;">
+</div>
+
+<!-- Footer -->
+<footer class="md-center md-light-grey md-padding-48 md-large" style="background-color: darkolivegreen; color: darkslategray;">
+</footer>
+</body>
+</html>

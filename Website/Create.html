@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Fire Risk</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="stylesheet" href="md.css">
+<style>
+    .nav-index:hover {background-color: darkolivegreen !important;}
+    .nav-Meeting_the_Brief:hover {background-color: darkolivegreen !important;}
+    .nav-Investigation:hover {background-color: darkolivegreen !important;}
+    .nav-PlanDesign:hover {background-color: darkolivegreen !important;}
+    .nav-Create:hover {background-color: darkolivegreen !important;}
+    .nav-Evaluation:hover {background-color: darkolivegreen !important;}
+    .nav-References:hover {background-color: darkolivegreen !important;}
+    .nav-Word_count:hover {background-color: darkolivegreen !important;}
+
+table {
+width: 100%;
+border-collapse: separate;
+border-spacing: 0;
+background-color: #032011;
+color: #ffffff;
+font-family: Arial, sans-serif;
+text-align: left;
+border-radius: 8px;
+overflow: hidden;
+box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+border: 1px solid rgba(255, 255, 255, 0.2);
+}
+ 
+th,td {
+padding: 12px;
+text-align: center;
+border: 1px solid rgba(255, 255, 255, 0.2);
+}
+ 
+th {
+background-color: #032011;
+font-weight: 1rem;
+}
+ 
+tr:nth-child(even) {
+background-color: #032011;
+}
+ 
+tr:hover {
+background-color: #01180c;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Links-->
+<div class="md-top">
+  <div class="md-row md-padding md-black">
+    <div class="md-col s1">
+      <a href="index.html" class="md-button md-block nav-index">index</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Meeting_the_Brief.html" class="md-button md-block nav-Meeting_the_Brief">Meeting the Brief</a>
+    </div>
+    <div class="md-col s1">
+      <a href="Investigation.html" class="md-button md-block nav-Investigation">Investigation</a>
+    </div>
+    <div class="md-col s2">
+      <a href="PlanDesign.html" class="md-button md-block nav-PlanDesign">Plan & Design</a>
+    </div>
+    <div class="md-col s1">
+      <a href="Create.html" class="md-button md-block nav-Create">Create</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Evaluation.html" class="md-button md-block nav-Evaluation">Evaluation</a>
+    </div>
+    <div class="md-col s1">
+      <a href="References.html" class="md-button md-block nav-References">References</a>
+    </div>
+    <div class="md-col s2">
+      <a href="Word_count.html" class="md-button md-block nav-Word_count">Word count</a>
+    </div>
+  </div>
+</div>
+
+<main>
+<!--Main content-->
+<div class="md-container" style="margin-top: 60px; max-width: 1400px; padding: 60px 20vw;">
+  <h1>Create</h1>
+  <div class="info">
+  <hr style="border:0; height: 1px; background-color: darkgray;">
+  <h3>Progress log</h3>
+  <h5>Week 1:</h5>
+    <p>I started by reading the project brief and familiarising myself with the key details. I started investigating different topics related to the environment and forests, including drought monitoring, fire risk systems and canopy cover monitoring. My aim was to pick a topic that would be well aligned with the brief. After looking at different options I decided to proceed with a fire risk monitoring system.
+   </p>
+  <h5>Week 2:</h5>
+  <p>My goal this week was to plan how my system would work, I considered different options. One option involved taking in smoke and light levels, to detect fire risk. Another option was to get data from temperature and soil moisture sensors to calculate fire risk, which I later picked. I decided how exactly I would meet each of the requirements. 
+  </p>
+  <h5>Week 3:</h5>
+  <p>I researched sensors that I could use for my project, I decided to use the Kitronik soil moisture sensor for BBC Micro: bit, for temperature I decided to use the built in temperature sensor. I looked into how these sensors work and how they could be connected to the Micro: bit.
+  </p>
+  <h5>Week 4:</h5>
+  <p>I went to Makecode and worked on my inputs, my analogue inputs are temperature and soil moisture, my digital input is button A on the Micro: bit. When button A is pressed an output consisting of the temperature, soil moisture and fire risk is displayed on the led screen. The system once started runs automatically, this week I met BR1. </p>
+  <h5>Week 5:</h5>
+  <p>Using the serial function I was able to send data from the Micro: bit into a csv file, for this I used a combination of Makecode and Python. The Micro: bit collected data, I ran the code on Thonny, and the data was sent over to a csv file to later be used as a part of my model. With this I met BR2.
+  </p>
+  <h5>Week 6:</h5>
+  <p>This week I worked on meeting BR3, I implemented if statements in my makecode code, which utilised data from the sensors. I used soil in a plant and altered conditions using a hair dryer and water. Based on these conditions it gave different outputs for the fire risk. 
+  </p>
+  <h5>Week 7:</h5>
+  <p> This week I developed my fire risk model using Python in Thonny. I created a formula that used the data from the temperature and soil moisture sensors to calculate a fire risk level, I tested different formulas to see which one worked best, I met AR1. 
+  </p>
+  <h5>Week 8:</h5>
+  <p>I explored how my disaster risk model behaves under different conditions by creating and testing two what-if scenarios. In each scenario I changed variables to simulate different conditions. This allowed me to meet AR2. </p>
+  <h5>Week 9:</h5>
+  <p>I extended my system to include a feedback mechanism, to achieve this is used Makecode, I extended my if statements in makecode to trigger an alert, with this I met AR3.</p>
+  <h5>Week 10:</h5>
+  <p>My aim for the last week was to record a video for meeting the brief and test the complete system. I looked over each part and made sure they functioned correctly. I proofread and rechecked my writeup to ensure accuracy.</p>
+  </div>
+  <hr style="border:0; height: 1px; background-color: darkgray;">
+</div>
+
+<div style="max-width: 850px; margin: 0 0 0 300px;">
+<br>
+<table style="table-layout: auto;">
+<thead>
+<tr>
+<th>#</th>
+<th>Description Of Test</th>
+<th>input</th>
+<th>Expected Outcome</th>
+<th>Actual Outcome</th>
+<th>Pass/Fail</th>
+</tr>
+</thead>
+<tr>
+<td>1</td>
+<td>Sensors test </td>
+<td>Room temperature:22 &nbsp;
+Dry soil:(high value) </td>
+<td>Temperature: 22, ±2 
+Soil: 700-800</td>
+<td>Temperature: 23 
+Soil: 772 </td>
+<td>pass </td>
+</tr>
+<tr>
+<td>2</td>
+<td>Model calculation</td>
+<td>High temprerature:39&nbsp; 
+Dry soil: 749 </td>
+<td>9.7</td>
+<td>9.7</td>
+<td>pass</td>
+</tr>
+<tr>
+<td>3</td>
+<td>What if scenario </td>
+<td>High temperature:37 
+High soil moisture:661 (wet soil) </td>
+<td>The model output should be lower (5.6) </td>
+<td>5.6 </td>
+<td>pass</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Adaptive mechanism</td>
+<td>High fire risk conditions (dry soil, high temperature) </td>
+<td>Noise alert triggered</td>
+<td>Noise alert triggered</td>
+<td>pass</td>
+</tr>
+</table>
+ <hr style="border:0; height: 1px; background-color: darkgray;">
+</div>
+<div class="md-container" style="margin-top: 60px; max-width: 1400px; padding: 60px 20vw;">
+  <div class="info">
+  <h3>Problem:</h3>
+  <p>
+   While doing the python code I encountered a problem with collecting data, I noticed that while altering conditions (increasing temperature, adding water to the plant). The Micro: bit kept sending the same values in every iteration of the loop. Because of this the fire risk model was not accurately calculating fire risk. The issue was that the code did not take in continuous data, it only displayed the first value it detected, and it got repeated in the loop repeatedly. To fix this, I debugged my code and realised it was an issue with the loop. I added a line to fetch and decode a reading every time the loop ran, with this I was able to record real time data, which ensured that my model reflected real life conditions. 
+  </p>
+  <h3>Model:</h3>
+  <p>My model: riskModel = round(abs((averageSoil - 500) * averageTemp) / 1000,1)
+  </p>
+  <p>The fire risk model calculates fire risk based on the data collected from the sensors. The reason I'm subtracting 500 from the soil readings is because, most soil readings are above 500, by subtracting it I'm bringing the values lower and therefore normalising them. Fire rosl increases by temperature, by multiplying the normalised values, the indicator will raise with higher values. I'm dividing by a 1000 and rounding to 1 decimal place, to bring the final output to a readable number, I'm also using “abs” to ensure that the score is always a positive number. </p>
+  <hr style="border:0; height: 1px; background-color: darkgray;">
+  <img src="conditions.jpg" alt="System Architecture" style="width:100%; max-width:1000px;height: auto;">
+</div>
+</main>
+<!-- Footer -->
+<footer class="md-center md-light-grey md-padding-48 md-large" style="background-color: darkolivegreen; color: darkslategray;">
+</footer>
+</body>
+</html>
